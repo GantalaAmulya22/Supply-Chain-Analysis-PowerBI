@@ -75,7 +75,7 @@ Developed an interactive Power BI dashboard to explore supply chain performance 
 ![Sales Dashboard](SALES.png)
 
 ### Inventory & Demand
-1[Inventory Dashboard](INVENTORY.png)
+![Inventory Dashboard](INVENTORY.png)
 
 ### Operations & Logistics
 ![Logistics Dashboard](LOGISTIC.png)
