@@ -68,7 +68,14 @@ This project analyzes supply chain operations using Power BI. It provides insigh
 Developed an interactive Power BI dashboard to explore supply chain performance across sales, inventory, supplier quality, and logistics.
 
 **Project File**
-* Power BI dashboard: Supply_Chain_Analysis.pbix
+* Power BI dashboard: supply_chain_project.pbix
 
 **Dashboard Screenshots**
-Screenshot files will be added below once their exact filenames are confirmed.
+### Sales & Revenue
+![Sales Dashboard](SALES.png)
+
+### Inventory & Demand
+1[Inventory Dashboard](INVENTORY%20%26MNG.png)
+
+### Operations & Logistics
+![Logistics Dashboard](LOGISTIC.png)
